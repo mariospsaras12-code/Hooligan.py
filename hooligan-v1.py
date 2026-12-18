@@ -1,5 +1,3 @@
-#Psaras Marios Angelos A.M.:6037
-
 import random
 
 CATS = ['1', '2', '3', '4', '5', '6', 'H']
